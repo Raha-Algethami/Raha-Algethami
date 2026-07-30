@@ -8,7 +8,7 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 - Computer Engineering student, passionate about how systems work — and how to break (and protect) them
 - Deeply interested in **Cybersecurity** — from network security to ethical hacking
@@ -18,7 +18,7 @@
 
 ---
 
-###  Tech Stack
+### Tech Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
@@ -43,11 +43,11 @@
 
 ---
 
-### 📫 Let's Connect
+### Let's Connect
 
 <p align="center">
-  <a href="raha.algethami@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="in/ raha-al-gethami-sa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:raha.algethami@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/raha-al-gethami-sa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>"Security is not a product, but a process." — Bruce Schneier</i></p>
