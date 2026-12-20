@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Raha 👋</h1>
 
-<h3 align="center">Computer Engineering Student | Cybersecurity Enthusiast | AI Explorer</h3>
+<h3 align="center">Computer Engineering Student | Cybersecurity & AI Explorer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=500&lines=Securing+systems%2C+one+line+at+a+time;Exploring+the+world+of+AI+%26+ML;Always+learning%2C+always+building" alt="Typing SVG" />
