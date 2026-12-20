@@ -13,7 +13,7 @@
 - Computer Engineering student, passionate about how systems work — and how to break (and protect) them
 - Deeply interested in **Cybersecurity** — from network security to ethical hacking
 - Exploring **Artificial Intelligence** and Machine Learning
-- Comfortable coding in **C++, Python, and Java**
+- Comfortable coding in **SQL, C++, Python, and Java**
 -  Currently sharpening my skills in secure software development and AI-driven security tools
 
 ---
