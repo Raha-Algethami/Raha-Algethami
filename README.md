@@ -17,31 +17,12 @@
 -  Currently sharpening my skills in secure software development and AI-driven security tools
 
 ---
+### Tech skills
 
-### Tech Skills
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
----
+- programming(Python, SQL, Java, C++)
+- Security tools like, Wireshark, Tcpdump, and comfortable with working with linux.
 
 
-###  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raha-Algethami&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Raha-Algethami&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
----
 
 ### Let's Connect
 
